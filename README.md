@@ -38,11 +38,11 @@ The app allows users to practice **Addition, Subtraction, and Multiplication** t
 > Below is a preview of the Math Game application interface:
 
 <p align="center">
-  <img src="screenshots/screen1.png" alt="Home Screen" width="250" />
+  <img src="https://github.com/muski630346/Math-Game-Android-App/blob/master/Screenshot%202026-01-01%20204327.png" alt="Home Screen" width="250" />
   &nbsp;&nbsp;&nbsp;
-  <img src="screenshots/screen2.png" alt="Game Screen" width="250" />
+  <img src="https://github.com/muski630346/Math-Game-Android-App/blob/master/Screenshot%202026-01-01%20204342.png" alt="Game Screen" width="250" />
   &nbsp;&nbsp;&nbsp;
-  <img src="screenshots/screen3.png" alt="Result Screen" width="250" />
+  <img src="https://github.com/muski630346/Math-Game-Android-App/blob/master/Screenshot%202026-01-01%20204752.png" alt="Result Screen" width="250" />
 </p>
 
 
